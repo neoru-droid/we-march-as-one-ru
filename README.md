@@ -3,7 +3,7 @@
 Кампания на 50 уровней, древо навыков, все 5 кириллических шрифтов и экран 30 достижений в меню игры (`v1.2`, сборка Steam `26651298`, Windows и Steam Deck).
 
 ## Скачать
-**[Скачать русификатор v1.2 (ZIP)](https://github.com/neoru-droid/we-march-as-one-ru/releases/download/v1.2.0/WeMarchAsOne-RU-v1.2.zip)** · [Как установить](#установка) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840161059)
+**[Скачать русификатор v1.2 (ZIP)](https://github.com/neoru-droid/we-march-as-one-ru/releases/download/v1.2.0/WeMarchAsOne-RU-v1.2.zip)** · [Все версии](https://github.com/neoru-droid/we-march-as-one-ru/releases) · [Как установить](#установка) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840161059)
 
 ![We March as One - Русификатор](docs/screenshots/cover_wide.png)
 
@@ -11,6 +11,18 @@
 1. **Windows:** закройте игру, распакуйте архив и запустите `WeMarchAsOne-RU-Setup.exe` -> **«Установить русификатор»** *(при окне SmartScreen: «Подробнее» -> «Выполнить в любом случае»)*.
 2. **Steam Deck / Linux:** распакуйте архив в одну папку и выполните `sh install-steamdeck.sh`.
 3. **Откат:** кнопка **«Вернуть оригинал»** в том же установщике. После обновлений игры запустите установку повторно.
+
+После установки папка игры выглядит так:
+
+```text
+We March as One/
+  WeMarchAsOne.exe
+  WeMarchAsOne_Data/
+    resources.assets
+    Managed/Assembly-CSharp.dll
+    StreamingAssets/aa/
+  ru_backup_orig/
+```
 
 ## Скриншоты
 <details>
