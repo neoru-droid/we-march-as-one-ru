@@ -1,16 +1,16 @@
 # We March as One - Русификатор
 
-Кампания на 50 уровней, древо навыков, все 5 кириллических шрифтов и экран 30 достижений в меню игры (`v1.2`, сборка Steam `26651298`, Windows и Steam Deck).
+Кампания на 50 уровней, древо навыков, все 5 кириллических шрифтов и экран 30 достижений в меню игры (`v1.3`, 0 `.exe`, сборка Steam `26651298`, Windows и Steam Deck).
 
 ## Скачать
-**[Скачать русификатор v1.2 (ZIP)](https://github.com/neoru-droid/we-march-as-one-ru/releases/download/v1.2.0/WeMarchAsOne-RU-v1.2.zip)** · [Все версии](https://github.com/neoru-droid/we-march-as-one-ru/releases) · [Как установить](#установка) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840161059)
+**[Скачать русификатор v1.3 (0 .exe, ZIP)](https://github.com/neoru-droid/we-march-as-one-ru/releases/latest)** · **VirusTotal:** [0/64](https://www.virustotal.com/gui/file/5192c4ea05279f4d139ae23550d9c727d34b34ef34665a401295bb47f0d6c879) · [Все версии](https://github.com/neoru-droid/we-march-as-one-ru/releases) · [Как установить](#установка) · [Руководство в Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=3840161059)
 
 ![We March as One - Русификатор](docs/screenshots/cover_wide.png)
 
 ## Установка
-1. **Windows:** закройте игру, распакуйте архив и запустите `WeMarchAsOne-RU-Setup.exe` -> **«Установить русификатор»** *(при окне SmartScreen: «Подробнее» -> «Выполнить в любом случае»)*.
-2. **Steam Deck / Linux:** распакуйте архив в одну папку и выполните `sh install-steamdeck.sh`.
-3. **Откат:** кнопка **«Вернуть оригинал»** в том же установщике. После обновлений игры запустите установку повторно.
+1. **Windows (0 .exe):** закройте игру, распакуйте архив целиком и запустите `WeMarchAsOne-RU-Install.bat` -> **«Установить русификатор»**.
+2. **Steam Deck / Linux:** распакуйте архив целиком и выполните `chmod +x install-steamdeck.sh && ./install-steamdeck.sh`.
+3. **Откат:** кнопка **«Вернуть оригинал»** в том же установщике (или `./install-steamdeck.sh --uninstall`). После обновлений игры запустите установку повторно.
 
 После установки папка игры выглядит так:
 
